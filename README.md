@@ -1,4 +1,3 @@
-# pp-online-shop
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -355,4 +354,3 @@ function addFromPopup(){ if(currentPopupProduct){ addToCart(currentPopupProduct.
 
 </body>
 </html>
-
